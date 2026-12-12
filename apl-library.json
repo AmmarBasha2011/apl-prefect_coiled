@@ -1,0 +1,20 @@
+{
+  "name": "prefect_coiled",
+  "package": "prefect-coiled",
+  "version": "1.0.0",
+  "title": "مكتبة prefect_coiled للغة APL",
+  "description": "مكتبة prefect_coiled للغة APL. كلمات عربية للغة APL تلف حزمة prefect_coiled.",
+  "entry": "prefect_coiled_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prefect-coiled"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prefect_coiled"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prefect_coiled"
+}
